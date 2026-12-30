@@ -1,0 +1,8 @@
+{
+  "name": "codeproof",
+  "version": "0.1.0",
+  "description": "Evidence-based implementation verification for Claude Code.",
+  "author": {
+    "name": "CodeProof POC"
+  }
+}
