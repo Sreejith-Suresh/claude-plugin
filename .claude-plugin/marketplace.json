@@ -1,0 +1,17 @@
+
+{
+  "name": "codeproof-marketplace",
+  "owner": {
+    "name": "YOUR_GITHUB_USERNAME"
+  },
+  "metadata": {
+    "description": "CodeProof Claude Code plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "codeproof",
+      "source": "./",
+      "description": "Implementation verification skill and protective hooks"
+    }
+  ]
+}
